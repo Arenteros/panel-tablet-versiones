@@ -13,6 +13,7 @@ Aquí se publica el panel para descargarlo y sus versiones nuevas.
 - Subir o bajar el volumen general, el de cada programa y el brillo de la pantalla.
 - Abrir programas y páginas web del PC con un toque.
 - Abrir en la tablet las pestañas que tienes en Chrome del PC.
+- Si transmites en Twitch: ver el chat en vivo y manejar Streamlabs (escenas, micrófono, grabar y salir en vivo).
 - Ordenarlo y configurarlo a tu gusto desde Leufü, la app del panel en el PC.
 
 ## Lo que necesitas
